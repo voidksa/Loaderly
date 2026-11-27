@@ -23,6 +23,15 @@ Windows installation and updates are managed by Microsoft Store. The Mac and Lin
 
 Mac requires macOS 13.3 or later. Quit Loaderly, open the DMG, and replace the app in Applications. Mac builds are not Apple Developer ID signed or notarized. See the [installation guide](https://loaderly.app/docs/installation/) for additional requirements.
 
+## New in 2.9.0
+
+- **Get files in Telegram.** Send a video or audio link to your own bot. Loaderly downloads it on your computer and sends the file back in the same chat, without a separate server. Invite guests, revoke access, and manage individual requests. Episode and quality selection is available on supported sites.
+- **Record two displays in one take.** Show them side by side or switch to either display in the editor without recording again. Trigger a zoom while recording and refine its timing afterward.
+- **Edit directly on the waveform.** Select a passage to listen, loop or delete it. Use two timers to freeze and compare moments in your video.
+- **Keep a TikTok photo album as photos or video.** Save the available images in order or create an MP4 with the original audio when available.
+
+[Full release notes](https://loaderly.app/updates/2.9.0/) · [Set up your Telegram bot](https://loaderly.app/docs/telegram-bot/)
+
 ## New in 2.8.1
 
 Downloads retry automatically after temporary failures. For supported direct downloads, Loaderly keeps verified parts instead of fetching them again. In **What’s new**, the 2.8.0 changes are still available in a separate, expandable section.
