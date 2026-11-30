@@ -23,6 +23,12 @@ Windows installation and updates are managed by Microsoft Store. The Mac and Lin
 
 Mac requires macOS 13.3 or later. Quit Loaderly, open the DMG, and replace the app in Applications. Mac builds are not Apple Developer ID signed or notarized. See the [installation guide](https://loaderly.app/docs/installation/) for additional requirements.
 
+## New in 3.0.0
+
+- Turn a website or app workflow into a free walkthrough. Edit descriptions, markers and zoom, then export a standalone interactive HTML file or an animated GIF.
+- Try the walkthrough in the step editor before sharing. Automatic click capture and field suggestions depend on the operating system and permissions; manual steps are available.
+- Review requests to view your shared library and revoke access in Settings.
+
 ## New in 2.9.0
 
 - **Get files in Telegram.** Send a video or audio link to your own bot. Loaderly downloads it on your computer and sends the file back in the same chat, without a separate server. Invite guests, revoke access, and manage individual requests. Episode and quality selection is available on supported sites.
