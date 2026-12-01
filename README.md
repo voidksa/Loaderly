@@ -23,6 +23,16 @@ Windows installation and updates are managed by Microsoft Store. The Mac and Lin
 
 Mac requires macOS 13.3 or later. Quit Loaderly, open the DMG, and replace the app in Applications. Mac builds are not Apple Developer ID signed or notarized. See the [installation guide](https://loaderly.app/docs/installation/) for additional requirements.
 
+## New in 3.0.2
+
+Show clean, unmarked guide steps and see when a new Windows release reaches Microsoft Store.
+
+- **Show a step without a marker**: Hide the marker and clear the caption for an image-only step. Custom captions stay.
+- **Windows update notices**: See the release listed by Microsoft Store. Download in Loaderly when it is offered to your device.
+- **Lighter background checks**: Checks the Store listing every five minutes with a window visible, or hourly when minimized or hidden.
+
+[Full release notes](https://loaderly.app/updates/3.0.2/)
+
 ## New in 3.0.1
 
 Export guide steps as PNG images, compare field corners and read messages in a larger window.
