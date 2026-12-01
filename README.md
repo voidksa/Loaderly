@@ -23,6 +23,19 @@ Windows installation and updates are managed by Microsoft Store. The Mac and Lin
 
 Mac requires macOS 13.3 or later. Quit Loaderly, open the DMG, and replace the app in Applications. Mac builds are not Apple Developer ID signed or notarized. See the [installation guide](https://loaderly.app/docs/installation/) for additional requirements.
 
+## New in 3.0.1
+
+Export guide steps as PNG images, compare field corners and read messages in a larger window.
+
+- **Export steps as PNG images**: Save one step as an image, or save selected steps or the whole guide to a folder.
+- **A clearer guide editor**: Step, marker, size and export controls stay in two rows on narrower windows.
+- **See the field shape before choosing**: Compare square, rounded and pill shapes inline. The radius slider appears only for rounded corners.
+- **More room to read messages**: Messages opens at the same size as My messages, with theme-aware selection and small-screen sizing.
+
+**macOS**: Fixed an issue that could prevent step capture from starting after selecting a window.
+
+https://loaderly.app/updates/3.0.1/
+
 ## New in 3.0.0
 
 - Turn a website or app workflow into a free walkthrough. Edit descriptions, markers and zoom, then export a standalone interactive HTML file or an animated GIF.
